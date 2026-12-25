@@ -8,6 +8,7 @@
 <meta name="author" content="SoftArchX">
 <title>Osmanlı Lale Devri</title>
 <style>
+/* Sayfa düzeni ve arayüz bileşenleri */
 :root{
   --ink:#172b3b;--ink-2:#294456;--cream:#f6f0e4;--paper:#fffaf0;--paper-2:#efe5d2;
   --red:#8b3341;--red-dark:#672532;--gold:#c69a45;--gold-light:#e6ca87;
@@ -84,7 +85,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:560px){.app-shell{padding:10px 12px 34px}.topbar{align-items:flex-start}.brand{font-size:13px}.top-actions{justify-content:flex-end}.icon-btn{padding:8px 10px;font-size:11px}.hero{border-radius:20px;min-height:300px}.hero p{font-size:14px}.home-lower,.summary-grid{grid-template-columns:1fr}.chapter-grid{grid-template-columns:1fr 1fr;gap:9px}.chapter-card{min-height:160px;padding:13px}.chapter-card strong{font-size:15px}.chapter-card small{font-size:10px}.answers{grid-template-columns:1fr}.section-head{align-items:flex-start}.progress-panel{gap:12px}.progress-track{flex-basis:100%}.team-inputs{grid-template-columns:1fr}.quiz-footer{align-items:stretch}.quiz-footer button{flex:1}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* Genişletilmiş oyun arayüzü */
+
 .class-selects{display:grid;grid-template-columns:1.4fr .8fr;gap:12px}.class-selects.single{grid-template-columns:1fr}.class-question-meta{font:700 11px Arial,sans-serif;letter-spacing:.08em;color:var(--red);text-transform:uppercase;margin:0 0 12px;padding:9px 12px;background:#f4ead8;border-radius:9px}
 .collection-progress{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--ink);color:#fffaf0;border-radius:14px;padding:15px 18px;margin-bottom:16px;font:13px Arial,sans-serif}.collection-progress span{color:#d7dfdc;font-size:12px}
 .collection-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.collection-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px;min-height:178px;position:relative}.collection-card.locked{opacity:.62;background:#eee8dd}.collection-card .collect-icon{font-size:30px;margin-bottom:10px}.collection-card h3{font-size:17px;margin:0 0 7px}.collection-card p{font:12px/1.65 Arial,sans-serif;color:var(--muted);margin:0}.collection-card small{display:block;font:700 10px Arial,sans-serif;letter-spacing:.12em;color:var(--red);margin-top:12px;text-transform:uppercase}.achievement-panel{padding:20px;margin-top:18px}.achievement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.achievement{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fffdf8}.achievement.earned{background:#f2e8d5;border-color:var(--gold)}.achievement strong{display:block;font-size:13px;margin-bottom:5px}.achievement span{font:11px/1.5 Arial,sans-serif;color:var(--muted)}.creator-credit{letter-spacing:.02em}.creator-credit strong{color:var(--red);letter-spacing:.05em}
@@ -102,7 +103,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:700px){.save-tools{align-items:flex-start;flex-direction:column}.save-tool-actions{width:100%}.save-tool-actions button{flex:1}}
 
 
-/* Sade hazırlayan notu: marka oyunun önüne geçmez. */
+
 .creator-note{display:flex;justify-content:flex-end;align-items:center;gap:5px;margin:9px 3px 0;color:var(--muted);font:11px/1.5 Arial,sans-serif}
 .creator-note strong{color:var(--red-dark);font-weight:700;letter-spacing:.01em}
 .creator-credit{color:var(--muted);font:10px Arial,sans-serif;letter-spacing:0;white-space:nowrap}
@@ -113,7 +114,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:850px){.clue-board{grid-template-columns:1fr}}
 @media(max-width:560px){.creator-credit{width:auto}.atelier-cards{grid-template-columns:1fr}}
 
-/* GitHub profil kutusu */
+
 .github-card{margin-top:16px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(115deg,#fffaf0,#f1e8d8);border:1px solid var(--line);border-radius:17px;box-shadow:0 7px 20px rgba(23,43,59,.045)}
 .github-card-copy{display:flex;align-items:center;gap:13px;min-width:0}
 .github-card-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;background:var(--ink);color:var(--gold-light);font:700 18px Arial,sans-serif}
@@ -130,7 +131,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:560px){.multi-submit{width:100%}}
 
 
-/* Yeni mini oyunlar */
+
 .atelier-game-board{margin:18px 0 8px}
 .memory-stats{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 16px}
 .memory-stats span{background:#f1e7d5;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:700 11px Arial,sans-serif;color:var(--ink-2)}
@@ -153,7 +154,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:650px){.memory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.memory-card{min-height:100px;font-size:12px}.cipher-slot,.cipher-letter{width:36px;height:42px}}
 
 
-/* Mevcut soru akışları için ipucu ve seri geri bildirimi */
+
 .quiz-footer-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
 .hint-btn{border-color:#cbb88f;background:#f4ead8;color:#684b20;font-weight:700}
 .hint-btn:hover:not(:disabled){background:#ead9b9;border-color:var(--gold)}
@@ -162,7 +163,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 .combo-note{display:inline-block;margin-left:7px;padding:4px 7px;border-radius:7px;background:#f2e6d0;color:#784b18;font:700 10px Arial,sans-serif}
 @media(max-width:560px){.quiz-footer-actions{width:100%;justify-content:stretch}.quiz-footer-actions button{flex:1}}
 
-/* Atölye için tek kişilik / takım yarışı seçimi */
+
 .atelier-mode-select{margin-top:18px;padding:24px}
 .atelier-mode-select-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
 .atelier-mode-select-head h3{font-size:24px;margin:7px 0}
@@ -191,7 +192,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:700px){.atelier-mode-select-head{flex-direction:column}.atelier-mode-buttons{grid-template-columns:1fr}.atelier-team-scores{grid-template-columns:repeat(2,minmax(0,1fr))}.atelier-team-score{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.atelier-mode-select{padding:16px}.atelier-team-setup-actions button{width:100%}.atelier-team-scores{grid-template-columns:1fr 1fr}}
 
-/* Günün Meydan Okuması */
+
 .daily-teaser{margin-top:18px;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;background:linear-gradient(115deg,#e9edf0,#fffaf0)}
 .daily-teaser-copy{display:flex;align-items:flex-start;gap:15px;min-width:0}
 .daily-teaser-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:var(--ink);color:var(--gold-light);font-size:23px}
@@ -214,7 +215,7 @@ h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:15px 0 16px;font-weight
 @media(max-width:480px){.daily-mode-buttons{grid-template-columns:1fr}.daily-team-inputs{grid-template-columns:1fr}.daily-team-setup-actions button{width:100%}}
 
 
-/* Görev günlüğü ve öğretmen masası */
+
 .quest-metric-grid,.teacher-metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 16px}
 .quest-metric{padding:17px 18px;border:1px solid var(--line);border-radius:15px;background:var(--paper);box-shadow:0 7px 20px rgba(23,43,59,.045);min-width:0}
 .quest-metric strong{display:block;font-size:clamp(20px,2vw,27px);line-height:1.25;overflow-wrap:anywhere}
@@ -237,7 +238,7 @@ body.board-presentation .app-shell{max-width:1400px}body.board-presentation .top
 @media(max-width:560px){.quest-next-panel{align-items:flex-start;flex-direction:column}.quest-next-panel button{width:100%}.quest-metric-grid,.teacher-metric-grid{gap:8px}.quest-metric{padding:13px}.quest-metric span{font-size:8px}.quest-row{grid-template-columns:1fr}.quest-row button{width:100%}.quest-daily-strip{grid-template-columns:1fr auto}.quest-daily-strip button{grid-column:1/-1;width:100%}.quest-achievement-grid,.teacher-help-grid{grid-template-columns:1fr}.teacher-actions{flex-direction:column}.teacher-actions button{width:100%}}
 
 
-/* Kavram rehberi */
+
 .glossary-teaser{margin-top:14px;padding:20px 23px;display:flex;align-items:center;justify-content:space-between;gap:18px;background:linear-gradient(115deg,#e9edf0,#fffaf0)}
 .glossary-teaser h2{font-size:22px;margin:6px 0}.glossary-teaser p{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:0;max-width:700px}
 .glossary-tools{padding:18px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(190px,.8fr) auto;gap:12px;align-items:end}
@@ -254,7 +255,7 @@ body.board-presentation .app-shell{max-width:1400px}body.board-presentation .top
 @media(max-width:600px){.glossary-teaser{align-items:flex-start;flex-direction:column}.glossary-teaser>button{width:100%}.glossary-grid{grid-template-columns:1fr}.glossary-tools{grid-template-columns:1fr}.glossary-clear{grid-column:auto}.glossary-result-line{align-items:flex-start;flex-direction:column}}
 
 
-/* Sınıf Mücadelesi: süre, final turu, cevap çalma ve istatistikler */
+
 .class-options{margin-top:15px;padding:15px;border:1px solid var(--line);border-radius:13px;background:#f7f1e7}
 .class-options h4{margin:0 0 9px;font-size:15px}
 .class-options-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;align-items:center}
@@ -534,6 +535,7 @@ body.board-presentation .app-shell{max-width:1400px}body.board-presentation .top
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
+// Oyun verileri ve bölüm tanımları
 'use strict';
 const chapters = [
  {title:'Yeni Bir Dönem',place:'İstanbul · 1718',symbol:'🕊️',subtitle:'Savaşların ardından İstanbul’da yeni bir dönem başlıyor.',lead:'Bir barış haberi İstanbul’a ulaşıyor. Şimdi tarih sahnesine çıkma zamanı.',story:[`Yıl 1718. Uzun süren savaşların ardından Osmanlı Devleti ile Avusturya ve Venedik arasında Pasarofça Antlaşması imzalandı. İstanbul’da yeni bir dönemin kapısı aralanıyordu.`,`Padişah III. Ahmet’ti. Devlet yönetiminde önemli rol oynayan sadrazam ise Nevşehirli Damat İbrahim Paşa’ydı. Bu dönemde savaşların yanında kültür, sanat, mimari ve Avrupa’yla ilişkiler de daha fazla gündeme gelecekti.`],mission:'Dönemin başlangıcını, padişahını ve yönetimdeki önemli kişiyi tanı.',facts:['Lale Devri genellikle 1718–1730 yılları arasına tarihlenir.','Başlangıç tarihi olarak Pasarofça Antlaşması kabul edilir.','Dönemin padişahı III. Ahmet’tir.'],questions:[
@@ -578,7 +580,7 @@ const chapters = [
  ]}
 ];
 
-// Her bölümdeki görevleri beş soruya çıkaran ek tarih görevleri.
+
 chapters[0].questions.push(
  {q:'Pasarofça Antlaşması 1718 yılında Osmanlı Devleti ile hangi devletler arasında imzalandı?',a:['Avusturya ve Venedik','İngiltere ve Fransa','Rusya ve İran','İspanya ve Portekiz'],c:0,e:'Pasarofça Antlaşması, Osmanlı Devleti ile Avusturya ve Venedik arasında imzalandı.'},
  {q:'Lale Devri için tarih kitaplarında genellikle hangi yıllar kullanılır?',a:['1453–1481','1603–1617','1718–1730','1839–1876'],c:2,e:'Lale Devri genellikle 1718 ile 1730 arasındaki dönem olarak ele alınır.'}
@@ -601,7 +603,7 @@ chapters[4].questions.push(
 );
 chapters[5].questions.push(
  {q:'Lale Devri’nde minyatür sanatıyla tanınan sanatçı kimdir?',a:['Levni','Nedim','İbrahim Müteferrika','Patrona Halil'],c:0,e:'Levni, dönemin tanınmış minyatür sanatçısıdır.'},
- {q:'“Lale Devri” adıyla ilgili hangi ifade doğrudur?',a:['Dönemin resmî devlet adıydı.','O yıllarda herkes aynı adı kullanıyordu.','Dönemden sonra tarih yazımında yaygınlaştı.','Padişahın unvanıydı.'],c:2,e:'“Lale Devri” adı dönemin resmî adı değildi; daha sonra tarihçi Ahmet Refik Altınay’ın çalışmalarıyla yaygınlaştı.'}
+ {q:'Nedim’in şiirleri ve Levni’nin minyatürleri birlikte düşünüldüğünde Lale Devri’nin hangi özelliği öne çıkar?',a:['Edebiyat ve görsel sanatların canlılığı','Matbaanın kapanması','Savaşların artması','Elçiliklerin sona ermesi'],c:0,e:'Nedim şiirleriyle, Levni ise minyatür sanatıyla tanınır. Bu iki isim dönemin kültür ve sanat hayatını yansıtır.'}
 );
 chapters[6].questions.push(
  {q:'Dönemin ekonomik ve toplumsal koşulları için hangi değerlendirme daha uygundur?',a:['Herkes aynı refah düzeyindeydi.','Saray çevresindeki gösteriş tüm toplumu temsil etmiyordu.','Ekonomik sorunlar hiç yaşanmadı.','Toplumsal farklılıklar yoktu.'],c:1,e:'Saray çevresindeki gösterişli yaşam, toplumun tamamının aynı refahı yaşadığı anlamına gelmez.'},
@@ -613,7 +615,7 @@ chapters[7].questions.push(
 );
 
 
-// Soru çeşitliliği: her bölümde çoklu seçim ve yorum/çıkarım soruları.
+
 chapters[0].questions.push(
  {q:'Pasarofça Antlaşması hakkında doğru olan bilgileri seç.',a:['1718 yılında imzalanmıştır.','Osmanlı Devleti ile Avusturya ve Venedik arasında yapılmıştır.','1730’daki isyanın ardından imzalanmıştır.','Lale Devri’nin bitiş tarihi kabul edilir.'],c:[0,1],type:'multi',kind:'Çoklu seçim',e:'Pasarofça Antlaşması 1718’de Osmanlı Devleti ile Avusturya ve Venedik arasında imzalandı. Bu tarih, Lale Devri’nin başlangıcı olarak kabul edilir.'},
  {q:'Bir tarihçi notunda “1718’de yapılan antlaşmanın ardından İstanbul’da savaşların yanında kültür ve sanat konuları da daha fazla gündeme geldi.” yazıyor. Bu not hangi dönemi anlatır?',a:['Lale Devri’ni','Tanzimat Dönemi’ni','Kurtuluş Savaşı’nı','Islahat Fermanı sonrasını'],c:0,kind:'Kaynak yorumlama',e:'Notta 1718 Pasarofça Antlaşması sonrasında başlayan dönem anlatılıyor. Bu dönem Lale Devri olarak adlandırılır.'}
@@ -636,7 +638,7 @@ chapters[4].questions.push(
 );
 chapters[5].questions.push(
  {q:'Nedim ve Levni ile ilgili doğru eşleştirmeleri seç.',a:['Nedim — Şair','Levni — Minyatür sanatçısı','Nedim — Sadrazam','Levni — Fransa elçisi'],c:[0,1],type:'multi',kind:'Eşleştirme',e:'Nedim Lale Devri’nin tanınmış şairidir. Levni ise minyatür sanatıyla tanınır.'},
- {q:'“Lale Devri” adının o yıllarda resmî olarak kullanılmadığı, daha sonra tarih yazımında yaygınlaştığı bilgisi bize neyi gösterir?',a:['Bazı tarihî dönem adlarının olaylardan sonra verilebildiğini','Dönemde hiç lale yetiştirilmediğini','Dönemin 1730’dan sonra başladığını','III. Ahmet’in bu adı taşıdığını'],c:0,kind:'Tarihsel yorum',e:'“Lale Devri” adı dönemin resmî adı değildi; tarihçi Ahmet Refik Altınay’ın 20. yüzyıl başındaki çalışmalarıyla yaygınlaştı.'}
+ {q:'Sadabad’ın Kâğıthane’de tanınan bir dinlenme ve eğlence alanı olması, Lale Devri’nin hangi yönünü yansıtır?',a:['Şehir yaşamı ve eğlence kültürüne verilen önemi','Deniz savaşlarının yoğunlaşmasını','Matbaanın askerî amaçla kurulmasını','Elçilik faaliyetlerinin sona ermesini'],c:0,kind:'Tarihsel yorum',e:'Sadabad, Kâğıthane’de dönemin tanınan dinlenme ve eğlence alanlarından biriydi.'}
 );
 chapters[6].questions.push(
  {q:'Dönemin toplumsal koşullarıyla ilgili doğru değerlendirmeleri seç.',a:['Saray çevresindeki gösterişli yaşam bütün halkın aynı refahı yaşadığını göstermez.','Ekonomik sıkıntılar ve yönetimden hoşnutsuzluklar vardı.','Toplumun bütün kesimleri aynı yaşam koşullarına sahipti.','1730’daki isyanı tek bir nedenle açıklamak yeterlidir.'],c:[0,1],type:'multi',kind:'Çoklu seçim',e:'Gösterişli yaşam daha çok saray ve çevresinde öne çıkıyordu. Ekonomik sıkıntılar ve yönetimden hoşnutsuzluklar da toplumsal tepkileri artırdı.'},
@@ -649,6 +651,7 @@ chapters[7].questions.push(
 
 
 
+// Soru türleri ve cevap yardımcıları
 function inferQuestionKind(q){
  if(q.kind)return q.kind;
  const text=q.q.toLocaleLowerCase('tr-TR');
@@ -703,8 +706,10 @@ function createQuestionOptions(wrap,q,onAnswer){
 }
 
 const defaultTeamNames=['Lale Takımı','Matbaa Takımı','Saray Takımı','Tulumbacı Takımı'];
+// Oyun durumu ve kayıt yapısı
 const defaultState={completed:[],points:0,chapterPoints:{},achievements:[],teams:[],classTurn:0,classQuestion:0,classChapter:0,classAnswers:[],classRunning:false,classSettings:{timerSeconds:30,allowSteal:true,doubleFinal:true},classTeamBestStreaks:[],classStealPending:false,classStealActive:false,classStealTeam:-1,classStealQueue:[],classStartedAt:'',classFinishedAt:'',chapterProgress:{},classQuestionOrder:[],classTeamStreaks:[],atelierBest:{},atelierClaimed:[],dailyChallenge:{date:'',order:[],index:0,score:0,answers:[],started:false,completed:false,reward:0,mode:'solo',teams:[],teamTurn:0},dailyStreak:0,lastDailyCompletedDate:'',dailyCompletedTotal:0,dailyBestScore:0};
 let state=loadState(),currentChapter=0,questionIndex=0,questionAnswered=false,classQuestionAnswered=false,toastTimer,classHintUsed=false,atelierHintUsed=false,classTimerInterval=null,classTimerRemaining=0,classQuestionStartedAt=0;
+// Koleksiyon ve başarı verileri
 const collectionCards=[
  {icon:'🕊️',title:'Pasarofça Mührü',date:'1718',text:'Pasarofça Antlaşması, Lale Devri olarak adlandırılan dönemin başlangıç noktası kabul edilir.'},
  {icon:'👑',title:'Sarayın İzleri',date:'III. Ahmet dönemi',text:'III. Ahmet padişah, Nevşehirli Damat İbrahim Paşa ise sadrazamdı.'},
@@ -729,6 +734,7 @@ const achievementInfo=[
  {name:'İstikrarlı Tarihçi',desc:'Üç gün art arda günlük meydan okumayı tamamla.'},
  {name:'Haftalık Seri',desc:'Yedi gün art arda günlük meydan okumayı tamamla.'}
 ];
+// Tarih Atölyesi veri kümeleri
 const atelierTimeline=[
  {id:'pasarofca',event:'Pasarofça Antlaşması imzalandı.',note:'Bu antlaşma, Lale Devri’nin başlangıcı kabul edilen gelişmedir.'},
  {id:'france-mission',event:'Yirmisekiz Çelebi Mehmed Efendi Fransa’ya elçi gönderildi.',note:'Elçi, Fransa’daki kurumları ve günlük yaşamı gözlemledi.'},
@@ -787,7 +793,7 @@ const atelierCouncil=[
  {q:'Bir araştırmacı Nedim ile Levni’yi aynı dönemin kültür hayatı içinde inceliyor. Hangi açıklama iki kişiyi doğru ayırt eder?',a:['Nedim şair, Levni minyatür sanatçısıdır.','Nedim elçi, Levni sadrazamdır.','İkisi de matbaayı kurmuştur.','İkisi de 1730 isyanının önderidir.'],c:0,kind:'Kültür ve sanat senaryosu',e:'Nedim şiirleriyle, Levni ise minyatür sanatıyla tanınır. İki isim dönemin farklı sanat alanlarını temsil eder.'},
  {q:'Saray çevresinde gösterişli eğlenceler düzenlenirken toplumun bazı kesimleri ekonomik sıkıntılar yaşıyor. Bir tarihçi hangi sonuca varırken daha dikkatli davranmış olur?',a:['Saray çevresindeki refahın toplumun tamamını temsil etmediğini belirtmek','Herkesin aynı refah düzeyinde olduğunu söylemek','Dönemde hiçbir toplumsal sorun yaşanmadığını ileri sürmek','İsyanın tek nedeninin sanat faaliyetleri olduğunu iddia etmek'],c:0,kind:'Toplumsal yorum',e:'Dönemin gösterişli yaşamı özellikle saray ve çevresinde öne çıkıyordu. Toplumun bütün kesimleri aynı yaşam koşullarına sahip değildi.'},
  {q:'1730’daki isyanı araştıran bir öğrenci ekonomik sıkıntıları, vergileri ve yönetimden duyulan hoşnutsuzluğu birlikte inceliyor. Bu yaklaşım neden yerindedir?',a:['Tarihî olayların birden fazla nedeni olabileceği için','Her tarihî olayın mutlaka tek nedeni olduğu için','Olayların sonuçları araştırılmaması gerektiği için','Sözlü anlatımların tek başına yeterli olduğu için'],c:0,kind:'Neden-sonuç analizi',e:'Tarihî olayları anlamak için siyasi, ekonomik ve toplumsal etkenleri birlikte değerlendirmek gerekir.'},
- {q:'Bir belgede “Lale Devri” ifadesi kullanılıyor. Araştırmacı, bu adın o yıllarda resmî olarak kullanılmadığını biliyor. Nasıl bir not düşmesi en doğrusudur?',a:['Bu adın daha sonraki tarih yazımında yaygınlaştığını açıklamak','Bu adı III. Ahmet’in resmî unvanı olarak göstermek','Dönemde lale yetiştirilmediğini söylemek','Belgedeki bütün bilgileri geçersiz saymak'],c:0,kind:'Tarihsel kaynak yorumu',e:'“Lale Devri” adı dönemin resmî adı değildi; daha sonra tarihçi Ahmet Refik Altınay’ın çalışmalarıyla yaygınlaştı.'}
+ {q:'Bir öğrenci Lale Devri’nin kültür hayatını anlatan bir sunum hazırlıyor. Hangi örnekleri birlikte kullanması en uygundur?',a:['Nedim’in şiirleri, Levni’nin minyatürleri ve Sadabad','Pasarofça Antlaşması, vergiler ve sınır savaşları','Tulumbacılar, donanma ve askerî eğitim','Patrona Halil İsyanı, taht değişikliği ve elçilik'],c:0,kind:'Kültür ve sanat senaryosu',e:'Nedim şiirleriyle, Levni minyatürleriyle tanınır. Sadabad ise dönemin dinlenme ve eğlence hayatını yansıtır.'}
 ];
 
 const dailyQuestionBank=[
@@ -809,10 +815,11 @@ const dailyQuestionBank=[
  {q:'Osmanlı topraklarında Lale Devri’nden önce matbaa bulunmadığı iddiası neden doğru değildir?',a:['Gayrimüslim toplulukların daha önce matbaaları vardı.','Matbaa yalnızca sarayda kullanılıyordu.','Matbaa 1800’lerde icat edildi.','Kitaplar hiç basılmıyordu.'],c:0,e:'Osmanlı topraklarında gayrimüslim toplulukların matbaaları daha önce de bulunuyordu. Burada söz edilen Türkçe eser basan ilk Müslüman matbaasıdır.'},
  {q:'Lale Devri’ndeki gösterişli yaşam toplumun tamamı için aynı refahı mı gösterir?',a:['Evet, herkes aynı koşullardaydı.','Hayır, refah toplumun her kesimine eşit yansımadı.','Evet, ekonomik sorun yaşanmadı.','Hayır, İstanbul’da hiç yapı inşa edilmedi.'],c:1,e:'Gösterişli yaşam özellikle saray ve çevresinde öne çıktı; toplumun bütün kesimleri aynı refahı yaşamıyordu.'},
  {q:'Matbaanın bilgi hayatına katkılarından biri nedir?',a:['Kitapların daha çok nüsha hâlinde çoğaltılmasını kolaylaştırması','Bütün kitapları ücretsiz yapması','El yazısını yasaklaması','Eğitimi sona erdirmesi'],c:0,e:'Matbaa, kitapların daha hızlı ve çok sayıda çoğaltılmasını kolaylaştırdı.'},
- {q:'“Lale Devri” adıyla ilgili hangi ifade doğrudur?',a:['Dönemin resmî adıydı.','O yıllarda padişah tarafından verilmişti.','Daha sonra tarih yazımında yaygınlaştı.','Bir antlaşmanın adıydı.'],c:2,e:'“Lale Devri” adı dönemin resmî adı değildi; tarihçi Ahmet Refik Altınay’ın çalışmalarıyla 20. yüzyıl başlarında yaygınlaştı.'},
+ {q:'1730’daki Patrona Halil İsyanı sırasında öldürülen sadrazam kimdir?',a:['Nevşehirli Damat İbrahim Paşa','Sokullu Mehmet Paşa','Köprülü Mehmet Paşa','Pargalı İbrahim Paşa'],c:0,e:'1730’daki isyan sırasında Nevşehirli Damat İbrahim Paşa öldürüldü.'},
  {q:'Lale Devri’ni anlamak için hangi yaklaşım daha uygundur?',a:['Sadece saray eğlencelerine bakmak','Yenilikleri ve dönemin toplumsal sorunlarını birlikte değerlendirmek','Bütün gelişmeleri tek nedene bağlamak','Yalnızca sanat eserlerini incelemek'],c:1,e:'Dönemi dengeli anlamak için kültürel gelişmeleri, yönetimi ve toplumsal-ekonomik koşulları birlikte değerlendirmek gerekir.'}
 ];
 
+// Kavram Rehberi verileri
 const glossaryTerms=[
  {term:'Antlaşma',category:'Olaylar ve tarih',definition:'İki veya daha fazla devlet arasında yapılan, tarafların üzerinde anlaştığı konuları belirleyen yazılı anlaşmadır.'},
  {term:'Pasarofça Antlaşması',category:'Olaylar ve tarih',definition:'1718’de Osmanlı Devleti ile Avusturya ve Venedik arasında imzalanan antlaşmadır. Lale Devri’nin başlangıcı genellikle bu tarihle ilişkilendirilir.'},
@@ -836,6 +843,7 @@ const glossaryTerms=[
  {term:'Tarihsel yorum',category:'Olaylar ve tarih',definition:'Tarihî kaynaklardan ve kanıtlardan yararlanarak geçmişteki olayları anlamlandırma çalışmasıdır.'}
 ];
 
+// Tarih Atölyesi oyun akışı
 let atelierMode='',atelierRound=0,atelierScore=0,atelierAnswered=false,atelierItems=[],atelierOrder=[],atelierOrderTeams=[],atelierPendingMode='',atelierPlayMode='solo',atelierTeams=[],atelierTeamTurn=0;
 let memoryDeck=[],memoryOpen=[],memoryMatched=[],memoryMoves=0,memoryBusy=false;
 let cipherLetters=[],cipherSelected=[],cipherSolved=false;
@@ -847,6 +855,7 @@ function exportSave(){try{const payload={format:'softarchx-osmanli-lale-devri',s
 function importSaveFile(file){if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const parsedFile=JSON.parse(String(reader.result||''));if(!parsedFile||typeof parsedFile!=='object'||Array.isArray(parsedFile))throw new Error('Geçersiz yedek');if(parsedFile.format&&parsedFile.format!=='softarchx-osmanli-lale-devri')throw new Error('Farklı uygulama yedeği');if(Number(parsedFile.saveVersion)>2)throw new Error('Daha yeni yedek sürümü');const data=parsedFile.data&&typeof parsedFile.data==='object'?parsedFile.data:parsedFile;const clean=structuredClone(defaultState);clean.completed=Array.isArray(data.completed)?[...new Set(data.completed.filter(n=>Number.isInteger(n)&&n>=0&&n<chapters.length))].sort((a,b)=>a-b):[];clean.points=Number.isFinite(Number(data.points))?Math.max(0,Math.min(100000000,Number(data.points))):0;clean.chapterPoints={};if(data.chapterPoints&&typeof data.chapterPoints==='object')Object.entries(data.chapterPoints).forEach(([k,v])=>{const i=Number(k),n=Number(v);if(Number.isInteger(i)&&i>=0&&i<chapters.length&&Number.isFinite(n))clean.chapterPoints[i]=Math.max(0,Math.min(100000000,n));});clean.achievements=Array.isArray(data.achievements)?[...new Set(data.achievements.filter(x=>achievementInfo.some(a=>a.name===x)))]:[];clean.teams=Array.isArray(data.teams)?data.teams.slice(0,4).map((t,i)=>({name:String(t?.name||defaultTeamNames[i]).slice(0,24),score:Number.isFinite(Number(t?.score))?Math.max(0,Math.min(100000000,Number(t.score))):0})):[];clean.classTurn=clean.teams.length?Math.max(0,Math.min(clean.teams.length-1,Number(data.classTurn)||0)):0;clean.classQuestion=Math.max(0,Number.isInteger(data.classQuestion)?data.classQuestion:0);clean.classChapter=Math.max(0,Math.min(chapters.length-1,Number(data.classChapter)||0));clean.classAnswers=Array.isArray(data.classAnswers)?data.classAnswers.filter(x=>x&&Number.isInteger(x.chapter)&&x.chapter>=0&&x.chapter<chapters.length&&Number.isInteger(x.question)&&x.question>=0&&x.question<chapters[x.chapter].questions.length&&Number.isInteger(x.team)&&x.team>=0&&x.team<clean.teams.length).slice(-500).map(x=>({chapter:x.chapter,question:x.question,team:x.team,correct:Boolean(x.correct),steal:Boolean(x.steal),timeout:Boolean(x.timeout),points:Math.max(0,Math.min(10000,Number(x.points)||0)),responseMs:Math.max(0,Math.min(3600000,Number(x.responseMs)||0))})):[];clean.classRunning=Boolean(data.classRunning);clean.classQuestionOrder=Array.isArray(data.classQuestionOrder)?data.classQuestionOrder.filter(x=>x&&Number.isInteger(x.chapter)&&x.chapter>=0&&x.chapter<chapters.length&&Number.isInteger(x.question)&&x.question>=0&&x.question<chapters[x.chapter].questions.length).slice(0,100):[];clean.classTeamStreaks=clean.teams.map((_,i)=>Math.max(0,Math.min(2,Number(data.classTeamStreaks?.[i])||0)));clean.classTeamBestStreaks=clean.teams.map((_,i)=>Math.max(0,Math.min(100,Number(data.classTeamBestStreaks?.[i])||0)));clean.classSettings={timerSeconds:[0,15,30,45].includes(Number(data.classSettings?.timerSeconds))?Number(data.classSettings.timerSeconds):30,allowSteal:data.classSettings?.allowSteal!==false,doubleFinal:data.classSettings?.doubleFinal!==false};clean.classStealPending=false;clean.classStealActive=false;clean.classStealTeam=-1;clean.classStealQueue=[];clean.classStartedAt=typeof data.classStartedAt==='string'?data.classStartedAt:'';clean.classFinishedAt=typeof data.classFinishedAt==='string'?data.classFinishedAt:'';clean.chapterProgress={};if(data.chapterProgress&&typeof data.chapterProgress==='object')Object.entries(data.chapterProgress).forEach(([k,v])=>{const i=Number(k);if(Number.isInteger(i)&&i>=0&&i<chapters.length&&v&&typeof v==='object'){clean.chapterProgress[i]={index:Math.max(0,Math.min(chapters[i].questions.length-1,Number(v.index)||0)),answered:Boolean(v.answered),selected:Array.isArray(v.selected)?[...new Set(v.selected.filter(n=>Number.isInteger(n)&&n>=0&&n<4))].slice(0,4):(Number.isInteger(v.selected)&&v.selected>=0&&v.selected<4?v.selected:null),streak:Math.max(0,Math.min(2,Number(v.streak)||0)),hintUsed:Boolean(v.hintUsed),eliminated:Array.isArray(v.eliminated)?[...new Set(v.eliminated.filter(n=>Number.isInteger(n)&&n>=0&&n<4))].slice(0,2):[]};}});clean.atelierBest={};const limits={chronology:100,people:120,truefalse:160,detective:120,memory:150,cipher:120,council:140};Object.entries(limits).forEach(([k,max])=>{if(Number.isFinite(Number(data.atelierBest?.[k])))clean.atelierBest[k]=Math.max(0,Math.min(max,Number(data.atelierBest[k])));});clean.atelierClaimed=Array.isArray(data.atelierClaimed)?[...new Set(data.atelierClaimed.filter(k=>Object.hasOwn(limits,k)))]:[];const dc=data.dailyChallenge&&typeof data.dailyChallenge==='object'?data.dailyChallenge:{};clean.dailyChallenge={date:/^\d{4}-\d{2}-\d{2}$/.test(dc.date||'')?dc.date:'',order:Array.isArray(dc.order)?dc.order.filter(n=>Number.isInteger(n)&&n>=0&&n<dailyQuestionBank.length).slice(0,5):[],index:Math.max(0,Math.min(4,Number(dc.index)||0)),score:Math.max(0,Math.min(100,Number(dc.score)||0)),answers:Array.isArray(dc.answers)?dc.answers.slice(0,5).map(a=>a&&Number.isInteger(a.selected)?{selected:Math.max(0,Math.min(3,a.selected)),correct:Boolean(a.correct)}:null):[],started:Boolean(dc.started),completed:Boolean(dc.completed),reward:Math.max(0,Math.min(75,Number(dc.reward)||0)),mode:dc.mode==='teams'?'teams':'solo',teams:Array.isArray(dc.teams)?dc.teams.slice(0,4).map((t,i)=>({name:String(t?.name||defaultTeamNames[i]).slice(0,24),score:Math.max(0,Math.min(1000,Number(t?.score)||0))})):[],teamTurn:Math.max(0,Math.min(3,Number(dc.teamTurn)||0))};clean.dailyStreak=Math.max(0,Math.min(10000,Number(data.dailyStreak)||0));clean.lastDailyCompletedDate=typeof data.lastDailyCompletedDate==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(data.lastDailyCompletedDate)?data.lastDailyCompletedDate:'';clean.dailyCompletedTotal=Math.max(0,Math.min(1000000,Number(data.dailyCompletedTotal)||0));clean.dailyBestScore=Math.max(0,Math.min(100,Number(data.dailyBestScore)||0));state=clean;updateAchievements();saveState();renderMap();renderCollection();renderAtelierMenu();createTeamInputs();renderDailyHomeCard();renderQuestLog();renderTeacherDesk();showToast('Yedek başarıyla geri yüklendi.');}catch(e){showToast('Bu dosya geçerli bir Lale Devri oyun yedeği değil.');}document.getElementById('importSaveFile').value='';};reader.onerror=()=>showToast('Yedek dosyası okunamadı.');reader.readAsText(file);}
 function showView(id){if(id!=='classView'&&typeof stopClassTimer==='function')stopClassTimer();document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));if(id==='homeView'&&typeof renderDailyHomeCard==='function')renderDailyHomeCard();if(id==='questLogView')renderQuestLog();if(id==='teacherDeskView')renderTeacherDesk();window.scrollTo({top:0,behavior:'smooth'});}
 function updateAchievements(){const done=state.completed.length;if(done>=1&&!state.achievements.includes('İlk Adım'))state.achievements.push('İlk Adım');if(done>=4&&!state.achievements.includes('Tarih Meraklısı'))state.achievements.push('Tarih Meraklısı');if(done>=8&&!state.achievements.includes('Lale Devri Uzmanı'))state.achievements.push('Lale Devri Uzmanı');if(state.points>=500&&!state.achievements.includes('Bilgi Avcısı'))state.achievements.push('Bilgi Avcısı');if(done>=4&&!state.achievements.includes('Koleksiyoncu'))state.achievements.push('Koleksiyoncu');if(done>=8&&!state.achievements.includes('Tam Koleksiyon'))state.achievements.push('Tam Koleksiyon');if(state.atelierClaimed.includes('detective')&&!state.achievements.includes('Arşiv Dedektifi'))state.achievements.push('Arşiv Dedektifi');if(state.atelierClaimed.includes('council')&&!state.achievements.includes('Divan Danışmanı'))state.achievements.push('Divan Danışmanı');if(['chronology','people','truefalse','detective','memory','cipher','council'].every(k=>state.atelierClaimed.includes(k))&&!state.achievements.includes('Atölye Ustası'))state.achievements.push('Atölye Ustası');if(state.dailyCompletedTotal>=1&&!state.achievements.includes('Günlük Oyuncu'))state.achievements.push('Günlük Oyuncu');if(state.dailyStreak>=3&&!state.achievements.includes('İstikrarlı Tarihçi'))state.achievements.push('İstikrarlı Tarihçi');if(state.dailyStreak>=7&&!state.achievements.includes('Haftalık Seri'))state.achievements.push('Haftalık Seri');}
+// Günlük meydan okuma sistemi
 function localDateKey(date=new Date()){const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return `${y}-${m}-${d}`;}
 function offsetDateKey(key,days){const [y,m,d]=key.split('-').map(Number);return localDateKey(new Date(y,m-1,d+days));}
 function seededDailyOrder(dateKey){let seed=Array.from(dateKey).reduce((acc,ch)=>(Math.imul(acc,31)+ch.charCodeAt(0))>>>0,2166136261);const pool=dailyQuestionBank.map((_,i)=>i);for(let i=pool.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[pool[i],pool[j]]=[pool[j],pool[i]];}return pool.slice(0,5);}
@@ -867,6 +876,7 @@ function nextDailyQuestion(){const dc=ensureDailyChallenge();if(!dc.answers[dc.i
 function completeDailyChallenge(){const dc=ensureDailyChallenge();if(dc.completed){renderDailyResult();return;}const today=localDateKey(),yesterday=offsetDateKey(today,-1);if(state.lastDailyCompletedDate!==today){state.dailyStreak=state.lastDailyCompletedDate===yesterday?state.dailyStreak+1:1;state.lastDailyCompletedDate=today;state.dailyCompletedTotal=(state.dailyCompletedTotal||0)+1;const reward=50+(dc.score===100?25:0);dc.reward=reward;state.points+=reward;}dc.completed=true;state.dailyBestScore=Math.max(state.dailyBestScore||0,dc.score);updateAchievements();saveState();updateProgress();renderCollection();renderDailyHomeCard();updateDailyStats();renderDailyResult();}
 function renderDailyResult(){const dc=ensureDailyChallenge();document.getElementById('dailyIntroPanel').classList.add('hidden');document.getElementById('dailyTeamSetup').classList.add('hidden');document.getElementById('dailyQuizPanel').classList.add('hidden');document.getElementById('dailyResultPanel').classList.remove('hidden');const perfect=dc.score===100;document.getElementById('dailyResultTitle').textContent=perfect?'Mükemmel sonuç!':'Meydan okuma tamamlandı!';const reward=dc.reward||50+(perfect?25:0);document.getElementById('dailyResultText').textContent=`Beş soruda ${dc.score} / 100 puan kazandın. ${reward} genel oyun puanı bu tarayıcının oyun hesabına eklendi. Günlük serin: ${displayedDailyStreak()} gün. ${perfect?'Bütün soruları doğru cevapladığın için 25 bonus puan kazandın.':'Yarın yeni sorularla tekrar karşılaşabilirsin.'}`;const board=document.getElementById('dailyTeamResults');if(dc.mode==='teams'&&dc.teams.length>1){const ordered=[...dc.teams].sort((a,b)=>b.score-a.score),tie=ordered.length>1&&ordered[0].score===ordered[1].score;board.classList.remove('hidden');board.innerHTML=`<h4>${tie?'Takımlar berabere!':'Günlük takım sıralaması'}</h4><ol>${ordered.map((t,i)=>`<li>${['🥇','🥈','🥉','🏅'][i]||'•'} ${escapeHtml(t.name)} <strong>${t.score} puan</strong></li>`).join('')}</ol>`;}else{board.classList.add('hidden');board.innerHTML='';}document.getElementById('dailyResultHomeBtn').textContent='Ana sayfaya dön';}
 
+// Keşif modu ve bölüm ilerlemesi
 function updateProgress(){const done=state.completed.length;document.getElementById('progressLabel').textContent=`${done} / ${chapters.length} bölüm tamamlandı`;document.getElementById('progressSub').textContent=done===chapters.length?'Tebrikler! Bütün bölümleri tamamladın.':done?`${chapters.length-done} bölüm daha seni bekliyor.`:'İlk görevin seni bekliyor.';document.getElementById('progressFill').style.width=`${done/chapters.length*100}%`;document.getElementById('totalPoints').textContent=state.points;const ranks=[{min:0,name:'Kâtip Adayı',next:300},{min:300,name:'Saray Kâtibi',next:700},{min:700,name:'Elçi',next:1200},{min:1200,name:'Saray Bilgesi',next:2000},{min:2000,name:'Tarih Ustası',next:null}];const rank=[...ranks].reverse().find(r=>state.points>=r.min)||ranks[0];const rankEl=document.getElementById('playerRank');if(rankEl)rankEl.textContent=rank.next?`${rank.name} · Sonraki unvana ${rank.next-state.points} puan`:`${rank.name} · En yüksek unvan`;}
 function chapterStars(points){return points>=250?3:points>=150?2:1;}
 function renderMap(){updateAchievements();updateProgress();const grid=document.getElementById('chapterGrid');grid.innerHTML='';chapters.forEach((ch,i)=>{const unlocked=i===0||state.completed.includes(i-1);const done=state.completed.includes(i);const btn=document.createElement('button');btn.type='button';btn.className='chapter-card';btn.disabled=!unlocked;const prog=state.chapterProgress[i];const count=ch.questions.length;const finished=done?count:(prog?Math.min(prog.index+(prog.answered?1:0),count):0);btn.innerHTML=`<span class="chapter-number">BÖLÜM ${String(i+1).padStart(2,'0')}</span><span class="chapter-symbol">${ch.symbol}</span><strong>${ch.title}</strong><small>${ch.place}</small><span class="chapter-extra">${done?`✓ Tamamlandı · ${'★'.repeat(chapterStars(state.chapterPoints[i]||0))}${'☆'.repeat(3-chapterStars(state.chapterPoints[i]||0))}`:unlocked?`${finished}/${count} görev`:'Kilitli'}</span><span class="chapter-status">${done?'✓':unlocked?'↗':'🔒'}</span>`;btn.addEventListener('click',()=>openChapter(i));grid.appendChild(btn);});}
@@ -946,6 +956,7 @@ function answerExplore(response,button){
 function nextExploreQuestion(){if(questionIndex<chapters[currentChapter].questions.length-1){const previous=state.chapterProgress[currentChapter]||{};const streak=Number(previous.streak)||0;questionIndex++;questionAnswered=false;state.chapterProgress[currentChapter]={index:questionIndex,answered:false,selected:null,streak};saveState();renderExploreQuestion();updateChapterStats();}else{completeChapter();}}
 function completeChapter(){if(!state.completed.includes(currentChapter))state.completed.push(currentChapter);state.completed.sort((a,b)=>a-b);state.chapterProgress[currentChapter]={index:chapters[currentChapter].questions.length-1,answered:true,selected:state.chapterProgress[currentChapter]?.selected??null};updateAchievements();saveState();document.getElementById('quizArea').classList.add('hidden');document.getElementById('chapterCompletion').classList.remove('hidden');document.getElementById('completionText').textContent=`${chapters[currentChapter].title} bölümünü tamamladın. Bu bölümde ${state.chapterPoints[currentChapter]||0} puan topladın ve ${chapterStars(state.chapterPoints[currentChapter]||0)} yıldız kazandın. ${state.completed.length===8?'Bütün bölümleri bitirdin ve Lale Devri Uzmanı oldun! Tarih koleksiyonunun tamamı açıldı.':'Yeni bilgiler öğrendin ve bu bölümün tarih kartını koleksiyonuna ekledin.'}`;const next=document.getElementById('nextChapterBtn');if(currentChapter===chapters.length-1){next.textContent='Bölüm haritasına dön';next.onclick=()=>{renderMap();showView('mapView');};}else{next.textContent='Sonraki bölüme geç →';next.onclick=()=>openChapter(currentChapter+1);}updateChapterStats();renderCollection();}
 function renderCollection(){updateAchievements();const grid=document.getElementById('collectionGrid');grid.innerHTML='';collectionCards.forEach((card,i)=>{const unlocked=state.completed.includes(i);const el=document.createElement('article');el.className='collection-card'+(unlocked?'':' locked');el.innerHTML=`<div class="collect-icon">${unlocked?card.icon:'🔒'}</div><h3>${unlocked?card.title:'Gizli tarih kartı'}</h3><p>${unlocked?card.text:'Bu kartı açmak için '+(i+1)+'. bölümü tamamla.'}</p><small>${unlocked?card.date:'Henüz keşfedilmedi'}</small>`;grid.appendChild(el);});document.getElementById('collectionCount').textContent=`${state.completed.length} / 8 kart açıldı`;document.getElementById('achievementCount').textContent=`${state.achievements.length} başarı kazanıldı`;const ag=document.getElementById('achievementGrid');ag.innerHTML='';achievementInfo.forEach(a=>{const earned=state.achievements.includes(a.name);const el=document.createElement('div');el.className='achievement'+(earned?' earned':'');el.innerHTML=`<strong>${earned?'🏅':'🔒'} ${a.name}</strong><span>${a.desc}</span>`;ag.appendChild(el);});}
+// Sınıf Mücadelesi
 function createTeamInputs(){const count=Number(document.getElementById('teamCount').value);const wrap=document.getElementById('teamInputs');wrap.innerHTML='';for(let i=0;i<count;i++){const div=document.createElement('div');div.className='field';const label=document.createElement('label');label.textContent=`${i+1}. takım`;label.htmlFor=`teamName${i}`;const input=document.createElement('input');input.id=`teamName${i}`;input.maxLength=24;input.value=state.teams[i]?.name||defaultTeamNames[i];input.placeholder=defaultTeamNames[i];div.append(label,input);wrap.appendChild(div);}}
 function shuffle(items){const arr=[...items];for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]];}return arr;}
 function buildClassQuestionOrder(){const selected=document.getElementById('classChapterSelect').value;const lengthSelect=document.getElementById('classLengthSelect');const selects=document.querySelector('.class-selects');lengthSelect.disabled=selected!=='all';lengthSelect.parentElement.classList.toggle('hidden',selected!=='all');selects.classList.toggle('single',selected!=='all');lengthSelect.title='Karışık turun uzunluğunu seç';let pool=[];if(selected==='all'){chapters.forEach((ch,ci)=>ch.questions.forEach((q,qi)=>pool.push({chapter:ci,question:qi})));pool=shuffle(pool);const length=document.getElementById('classLengthSelect').value;const count=length==='all'?pool.length:Math.min(Number(length),pool.length);state.classQuestionOrder=pool.slice(0,count);}else{const ci=Number(selected);pool=chapters[ci].questions.map((q,qi)=>({chapter:ci,question:qi}));state.classQuestionOrder=shuffle(pool);}state.classQuestion=0;classQuestionAnswered=false;saveState();}
@@ -1305,6 +1316,7 @@ function chapterDoneCount(index){
   if(!progress)return 0;
   return Math.min(chapters[index].questions.length,Math.max(0,Number(progress.index)||0)+(progress.answered?1:0));
 }
+// Görev Günlüğü ve Öğretmen Masası
 function renderQuestLog(){
   if(!document.getElementById('questLogView'))return;
   const oldAchievementCount=state.achievements.length;updateAchievements();if(state.achievements.length!==oldAchievementCount)saveState();
@@ -1399,7 +1411,7 @@ function updateTeacherFullscreenLabel(){
   if(btn)btn.textContent=document.fullscreenElement?'⛶ Tam ekrandan çık':'⛶ Tam ekranı aç';
 }
 function resetAll(){if(!confirm('Keşif ilerlemesi, puanlar, koleksiyon ve başarılar silinsin mi? Bu işlem geri alınamaz.'))return;state=structuredClone(defaultState);saveState();renderMap();renderCollection();renderAtelierMenu();renderQuestLog();renderTeacherDesk();showToast('Oyun ilerlemesi sıfırlandı.');showView('homeView');}
-// Navigation
+// Sayfa gezinmesi
 ['homeBtn'].forEach(id=>document.getElementById(id).addEventListener('click',()=>showView('homeView')));
 document.getElementById('exploreBtn').addEventListener('click',()=>{renderMap();showView('mapView');});
 document.getElementById('continueBtn').addEventListener('click',()=>{renderMap();showView('mapView');});
@@ -1468,7 +1480,7 @@ document.getElementById('playAgainBtn').addEventListener('click',openClass);
 document.getElementById('setupTab').addEventListener('click',()=>{stopClassTimer();document.getElementById('classSetupPanel').classList.remove('hidden');document.getElementById('classPlayPanel').classList.add('hidden');document.getElementById('classResultsPanel').classList.add('hidden');document.getElementById('setupTab').classList.add('active');document.getElementById('playTab').classList.remove('active');document.getElementById('resultsTab').classList.remove('active');});
 document.getElementById('playTab').addEventListener('click',()=>{if(state.teams.length){document.getElementById('classSetupPanel').classList.add('hidden');document.getElementById('classResultsPanel').classList.add('hidden');document.getElementById('classPlayPanel').classList.remove('hidden');document.getElementById('playTab').classList.add('active');document.getElementById('resultsTab').classList.remove('active');}});
 document.getElementById('resultsTab').addEventListener('click',()=>{if(state.teams.length)showClassResults();});
-// Utility menu: reset by keyboard shortcut for teacher, intentionally confirmed.
+// Menü ve klavye kısayolları
 document.addEventListener('keydown',e=>{if(e.altKey&&e.shiftKey&&e.key.toLowerCase()==='r')resetAll();});
 renderMap();renderCollection();renderAtelierMenu();createTeamInputs();renderDailyHomeCard();renderQuestLog();renderTeacherDesk();renderGlossary();updateTeacherFullscreenLabel();
 </script>
